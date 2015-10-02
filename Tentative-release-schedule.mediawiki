@@ -44,11 +44,19 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |-
 |As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
 |-
-|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|As an owner, when a borrower offers a trade I will be notified of the trade.||❌
 |-
-|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|As an owner, I can accept or decline a trade.||❌
 |-
-|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.||❌
 |-
-|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|As a borrower or owner, when composing a trade or counter-trade I can edit the trade.||❌
+|-
+|As a borrower, when composing a trade or counter-trade I can delete the trade||❌
+|-
+|As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.||❌
+|-
+|As an owner or borrower, I can browse all past and current trades involving me.||❌
+|-
+|As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.||❌
 |}
