@@ -1,4 +1,5 @@
 # Welcome to CMPUT301F15T132 Group!
+[### Sample Wiki Page](https://github.com/CMPUT301W13T05/ClassProject)
 ## Project Part 2
 ### 1. Requirements Specification:
 Describe, using detailed textual use cases, the tasks for completing each type of entry. For each user story in the project description, add a reasonable set of verifying tests. For easier reference (such as in planning), number the use cases and user stories. This information will likely evolve and should be maintained up-to-date in your team wiki. A "surprise" change will be introduced after project part 2.
