@@ -1,4 +1,4 @@
-By April 2, the implementation of the project satisfies the following specified requirements.
+By Oct 2nd, the implementation of the project satisfies the following specified requirements.
 {|!! Original Requirements!! 
 |-
 |  As a user, I want to record recipes. || √                     
