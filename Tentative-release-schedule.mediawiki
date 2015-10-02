@@ -18,17 +18,17 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |  As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.|| ❌
 |}
 
-{|!! New Requirements!! 
+{|!! Friends!! 
 |-
-|  As a user, I want to search recipes I downloaded already. [s] || √
+|  As a user, I want to search recipes I downloaded already. [s] || ❌
 |-
-|  As a user, I want to delete cached recipes (downloaded). [s] || √
+|  As a user, I want to delete cached recipes (downloaded). [s] || ❌
 |-
-|  As a user, I want to email other users recipes that they can immediately import into their recipe program.  [s] || √
+|  As a user, I want to email other users recipes that they can immediately import into their recipe program.  [s] || ❌
 |-
-|  As a user, I want to optionally browse recipes with only photos. [s] || √
+|  As a user, I want to optionally browse recipes with only photos. [s] || ❌
 |-
-|  As a user, I want to query recipes based on a subset of my ingredients. [s] || √
+|  As a user, I want to query recipes based on a subset of my ingredients. [s] || ❌
 |}
 
 
