@@ -32,13 +32,13 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |}
 {|!! Browse Search Inventories of Friends !! 
 |-
-|  As an borrower, I want to search the inventories of my friends. || 
+|  As an borrower, I want to search the inventories of my friends. || ❌
 |-
-|  As an borrower, I want to search/browse the inventories of my friends by category. || 
+|  As an borrower, I want to search/browse the inventories of my friends by category. || ❌
 |-
-|  As an borrower, I want to search/browse the inventories of my friends by textual query.. || 
+|  As an borrower, I want to search/browse the inventories of my friends by textual query.. || ❌
 |-
-|  As an owner, any of my publicly shared items will be browseable / searchable by my friends. || 
+|  As an owner, any of my publicly shared items will be browseable / searchable by my friends. || ❌
 
  
 |}
