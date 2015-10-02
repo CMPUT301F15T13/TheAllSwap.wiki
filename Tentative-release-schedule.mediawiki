@@ -39,6 +39,16 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |  As an borrower, I want to search/browse the inventories of my friends by textual query.. || ❌
 |-
 |  As an owner, any of my publicly shared items will be browseable / searchable by my friends. || ❌
-
- 
+|}
+{|!! Trade with Friends!!
+|-
+|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|-
+|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|-
+|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|-
+|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
+|-
+|As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.||❌
 |}
