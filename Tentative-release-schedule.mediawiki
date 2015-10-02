@@ -1,21 +1,21 @@
 By Oct 2nd, the implementation of the project satisfies the following specified requirements.
 {|!! Inventory!! 
 |-
-|  As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. || √                     
+|  As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. || ❌                    
 |-
-|  As an owner, I want to view my inventory and its details.|| √
+|  As an owner, I want to view my inventory and its details.|| ❌
 |-
-|  As an owner, I want to view each of my inventory items.|| √
+|  As an owner, I want to view each of my inventory items.|| ❌
 |-
-|  As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.|| √
+|  As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.|| ❌
 |-
-|  As an owner, I want to edit and modify inventory items.|| √
+|  As an owner, I want to edit and modify inventory items.|| ❌
 |-
-|  As an owner, I want to delete inventory items.|| √
+|  As an owner, I want to delete inventory items.|| ❌
 |-
-|  As an owner, I want the category for an item to be one of 10 relevant categories for <THINGS>.|| √
+|  As an owner, I want the category for an item to be one of 10 relevant categories for <THINGS>.|| ❌
 |-
-|  As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.|| √
+|  As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.|| ❌
 |}
 
 {|!! New Requirements!! 
