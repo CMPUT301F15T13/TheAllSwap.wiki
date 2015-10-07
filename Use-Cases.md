@@ -59,3 +59,20 @@ Normal Execution Path|1. User opens create a trade page with internet is off
 Test Description| Tests after adding trades without internet connection.
 ||Tests adding trades are saved locally.
 Test Source |[AddTradesTest]() 
+
+|UC4|   |
+|---|---|
+|Use case name:| Check if offline created trades are successfully pushed.
+|Triggering event:|internet reconnected with offline trades created.
+|Brief description:|user can created an trade offline and when internet is back the item will be pushed through internet
+|Actors:|User, system, server
+|Preconditions:|server should be switched off then create trades and on for item push.
+|Postconditions:|user can create trades while offline.
+|Input:|Offline created trades.
+Output:|New created trades will be shown in the browse trading page.
+Normal Execution Path|1. UC#3 works
+||2. Server reconnected.
+||3. User can browse new trades. 
+Test Description| Tests after adding new trades without internet connection
+||Tests reconnect internet get new trades.
+Test Source |[Re connection trades push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/UserOfflineTradingTest.java) 
