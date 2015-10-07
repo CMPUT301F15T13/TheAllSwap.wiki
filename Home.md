@@ -10,7 +10,7 @@
 
 *Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. This will be used to help track progress on completing the requirements.
 
-* **[Release Planning](https://github.com/CMPUT301F15T13/TheAllSwap/wiki/Tentative-release-**schedule)**
+* **[Releasing Plan](https://github.com/CMPUT301F15T13/TheAllSwap/wiki/Tentative-release-**schedule)**
 
 ### 4. Glossary and Information Sources:
 
