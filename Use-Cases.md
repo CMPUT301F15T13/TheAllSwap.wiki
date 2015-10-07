@@ -25,7 +25,7 @@ Test Description| Tests after adding new item without internet connection.
 ||Tests adding item is saved locally.
 Test Source |[AddItemTest]() 
 
-|UC1|   |
+|UC2|   |
 |---|---|
 |Use case name:| Check if offline created item is successfully pushed.
 |Triggering event:|internet reconnected with offline item created.
@@ -41,3 +41,21 @@ Normal Execution Path|1. UC#1 works
 Test Description| Tests after adding new item without internet connection
 ||Tests reconnect internet get new item.
 Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/OfflineUserActivityTest.java) 
+
+|UC3|   |
+|---|---|
+|Use case name:| Create trade while offline 
+|Triggering event:|User wants to create trades while offline
+|Brief description:|Allows user to create trades while offline.
+|Actors:|User, system, server
+|Preconditions:|Server must be offline.
+|Postconditions:|user can create trades while offline.
+|Input:|User input a new trade application and expense information to the system.
+Output:|System saves new trades information locally.
+Normal Execution Path|1. User opens create a trade page with internet is off
+||2. System loads list of trades application and expense for user to modify
+||3. User setup the details of the trades and confirm for the changes.
+||4. System save trades information locally.
+Test Description| Tests after adding trades without internet connection.
+||Tests adding trades are saved locally.
+Test Source |[AddTradesTest]() 
