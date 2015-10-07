@@ -13,4 +13,5 @@ Plan the major use cases and user stories that need to be done for project part 
 [**Release Planning**](https://github.com/CMPUT301F15T13/TheAllSwap/wiki/Tentative-release-schedule)
 ### 4. Glossary and Information Sources:
 Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly LICENSE your project.
+
 **[License Page](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/LICENSE)**
