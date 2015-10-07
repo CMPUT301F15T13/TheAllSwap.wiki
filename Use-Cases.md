@@ -15,12 +15,12 @@
 |Actors:|User, system, server
 |Preconditions:|Server must be offline.
 |Postconditions:|user can create item while offline.
-|Input:|User tells system to add a new item
-Output:|System displays item details user can modify on screen.
+|Input:|User input new item details to the system.
+Output:|System saves new item details locally.
 Normal Execution Path|1. User opens create item page with internet is off
 ||2. System loads list of item details for user to modify
 ||3. User setup the details of the item and confirm for the changes.
 ||4. System save item information locally.
-Test Description| Tests visibility of listview of questions
-||Tests adding question adds to listview in UI
+Test Description| Tests after adding new item without internet connection.
+||Tests adding item is saved locally.
 Test Source |[AddItemTest]() 
