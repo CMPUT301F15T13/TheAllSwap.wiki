@@ -24,3 +24,20 @@ Normal Execution Path|1. User opens create item page with internet is off
 Test Description| Tests after adding new item without internet connection.
 ||Tests adding item is saved locally.
 Test Source |[AddItemTest]() 
+
+|UC1|   |
+|---|---|
+|Use case name:| Check if offline created item is successfully pushed.
+|Triggering event:|internet reconnected with offline item created.
+|Brief description:|user can created an item offline and when internet is back the item will be pushed through internet
+|Actors:|User, system, server
+|Preconditions:|server should be switched off then create item and on for item push.
+|Postconditions:|user can create item while offline.
+|Input:|Offline created item.
+Output:|New created item will be shown in the browse item page.
+Normal Execution Path|1. UC#1 works
+||2. Server reconnected.
+||3. User can browse new item 
+Test Description| Tests after adding new item without internet connection
+||Tests reconnect internet get new item.
+Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/OfflineUserActivityTest.java) 
