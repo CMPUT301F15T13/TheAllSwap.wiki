@@ -76,3 +76,20 @@ Normal Execution Path|1. UC#3 works
 Test Description| Tests after adding new trades without internet connection
 ||Tests reconnect internet get new trades.
 Test Source |[Re connection trades push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/UserOfflineTradingTest.java) 
+
+|UC4|   |
+|---|---|
+|Use case name:| browse cached list of inventory.
+|Triggering event:|User enter the pre-browsed list of friends' inventory.
+|Brief description:|user can browse the inventories of friends that I previously looked at.
+|Actors:|User, system
+|Preconditions:|User have previously browsed friends' inventory.
+|Postconditions:|user can browse cached friends' inventory.
+|Input:|User watched some friends' inventory.
+Output:|pre-browsed list of friends' inventory is non-empty.
+Normal Execution Path|1. User watch a list of friends inventory
+||2. System saves the list of inventory.
+||3. User enter the pre-browsed friends' inventory
+||4. System lists the cached inventory. 
+Test Description| Tests after browsing the friends' inventory, test if cached list is same as those browsed before.
+Test Source |[Pre-browsed friends' inventory list]() 
