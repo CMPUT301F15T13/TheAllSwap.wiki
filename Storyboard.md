@@ -3,3 +3,6 @@ Inventory storyboard
 
 Friend storyboard
 ![](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Friends%20Storyboard.png)
+
+Trade with Friends
+![](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Trade%20with%20Friends.png)
