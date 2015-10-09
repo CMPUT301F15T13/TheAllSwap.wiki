@@ -35,6 +35,7 @@ A borrower is also a user, but a borrower can only **'borrow' things** from frie
 
 ### Friends
 A **friend** is created by a **user** by searching this **friend**'s user name.
+a person who helps or supports someone or something. (cited from http://www.merriam-webster.com/dictionary/friend)
 
 ###Offer
 
