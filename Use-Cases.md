@@ -454,7 +454,7 @@ Test Source|[SearchInventoryTest]()
 ||3. User can select item
 ||4. System displays additional item details underneath on same screen. User can continue scrolling and viewing other inventory items.
 |Test Description| Tests information retrived from Inventory
-Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
 |UC29|   |
 |---|---|
@@ -471,7 +471,7 @@ Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/Th
 ||3. User enters name of new item. User may also add other details now or later.
 ||4. User presses confirm add button. System adds item to inventory.
 |Test Description| Tests items are added to inventory
-Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
 |UC30|   |
 |---|---|
@@ -488,7 +488,7 @@ Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/Th
 ||3. User enters any changes to details about an item. Presses confirm.
 ||4. System changes item information.
 |Test Description| Tests ability to change item information in inventory.
-Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
 |UC31|   |
 |---|---|
@@ -505,5 +505,5 @@ Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/Th
 ||3. User presses delete button. Clicks yes on confirm dialog.
 ||4. System removes item from inventory.
 |Test Description| Tests removal from inventory.
-Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
