@@ -6,11 +6,11 @@
 
 ### Inventory
 
-A complete list of the things that are in a place.(cited from http://www.merriam-webster.com/dictionary/inventory)
+A complete list of the things that are in a place. (cited from http://www.merriam-webster.com/dictionary/inventory)
 
 ### Item
-An item is the components in users' **inventory**.
-
+An item is a component in users' **inventory**.
+An item is "an individual thing" (cited from http://www.merriam-webster.com/dictionary/item)
 
 ### Trade
 Trade involves the transfer of the ownership of goods or services from one person or entity to another in exchange for other goods or services or for money. (cited from https://en.wikipedia.org/wiki/Trade)
