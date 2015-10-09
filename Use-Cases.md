@@ -109,7 +109,7 @@ Normal Execution Path|1. User selects photographs from the local dictionary.
 ||3. System searches for the item.
 ||4. System attaches photographs to that item. 
 Test Description| Test if photographs have been attached to items.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographOfItemsTest.java) 
+Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC7|   |
 |---|---|
@@ -507,4 +507,3 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 ||4. System removes item from inventory.
 |Test Description| Tests removal from inventory.
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
-
