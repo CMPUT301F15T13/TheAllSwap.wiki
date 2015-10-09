@@ -28,6 +28,7 @@ A user (computing) is a person or software using an information system (https://
 
 ### Owner
 An **owner** is a **user** that has **thing** that a **friend** want to **trade**
+belonging to oneself or itself. (cited from http://www.merriam-webster.com/dictionary/owner)
 ### Borrower
 
 The person who receives with the implied or expressed intention of returning the same or an equivalent.(Cited from http://www.merriam-webster.com/dictionary/borrower)
