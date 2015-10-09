@@ -23,7 +23,7 @@ Normal Execution Path|1. User opens create item page with internet is off
 ||4. System save item information locally.
 Test Description| Tests after adding new item without internet connection.
 ||Tests adding item is saved locally.
-Test Source |[AddItemTest]() 
+Test Source |[AddItemTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/OfflineUserActivityTest.java) 
 
 |UC2|   |
 |---|---|
