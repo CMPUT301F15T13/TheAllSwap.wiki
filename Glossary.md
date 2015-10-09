@@ -9,6 +9,7 @@
 
 
 ### Trade
+Trade involves the transfer of the ownership of goods or services from one person or entity to another in exchange for other goods or services or for money. (cited from https://en.wikipedia.org/wiki/Trade)
 A **trade** is a exchange **things** between **borrower** and **owner**. More specifically, when an **owner** accepts a **borrower's** **offer**
 
 ### Transaction
