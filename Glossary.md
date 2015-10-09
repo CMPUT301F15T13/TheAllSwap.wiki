@@ -5,7 +5,7 @@
 ### Inventory
 
 ### Item
-An item is 
+An item is the components in users' inventory.
 
 
 ### Trade
