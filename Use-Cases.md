@@ -98,14 +98,14 @@ Test Source |[Pre-browsed friends' inventory list]()
 |---|---|
 |Use case name:| Photographs of Items - Optionally attach photographs of items.
 |Triggering event:|User wants to attach photographs of items.
-|Brief description:|User can optionally attarch photographs while uploading items.
+|Brief description:|User can optionally attach photographs while uploading items.
 |Actors:|User, system
 |Preconditions:|User enter the upload item activity.
 |Postconditions:|User can attach photographs optionally.
 |Input:|Optionally attach photographs of items.
 Output:|The photographs are attached to items.
 Normal Execution Path|1. User selects photographs from the local dictionary.
-||2. User selectes which item to attach.
+||2. User selects which item to attach.
 ||3. System searches for the item.
 ||4. System attaches photographs to that item. 
 Test Description| Test if photographs have been attached to items.
@@ -122,7 +122,7 @@ Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwa
 |Input:|User selects an item to view.
 Output:|The attached photographs have been shown.
 Normal Execution Path|1. User selects an item from inventory.
-||2. System seraches for the item.
+||2. System searches for the item.
 ||3. System reads the attached photographs.
 ||4. User sees the attached photographs. 
 Test Description| Test if the photographs have been correctly shown.
@@ -139,7 +139,7 @@ Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwa
 |Input:|User selects photographs for an item to delete.
 Output:|The attached photographs have been deleted.
 Normal Execution Path|1. User selects an item from inventory.
-||2. System seraches for the item.
+||2. System searches for the item.
 ||3. System deletes the attached photographs.
 ||4. User can not see the attached photographs. 
 Test Description| Test if the photographs have been correctly deleted.
@@ -207,7 +207,7 @@ Test Source |[ConfigurationTest](https://github.com/CMPUT301F15T13/TheAllSwap/bl
 |Input:|User edits his/her profile.
 Output:|The profile has been edited.
 Normal Execution Path|1. User enters the new information of his/her profile.
-||2. System searchs for user's information.
+||2. System searches for user's information.
 ||3. System changes the corresponding edited profile information.
 ||4. User's profile has been edited.
 Test Description| Test if user's name has been edited.
@@ -354,7 +354,7 @@ Normal Execution Path|1. User opens friends page
 ||4. System sends name to server
 ||5. Server adds friend to profile.
 Test Description| Tests to see that the friend was added successfully
-Test Source|[FriendsTest]() 
+Test Source|[FriendsTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/FriendsTest.java) 
 
 |UC23|   |
 |---|---|
@@ -372,7 +372,7 @@ Normal Execution Path|1. User opens friends page
 ||4. System sends name to server
 ||5. Server removes friend from profile
 Test Description| Tests to see that the friend was removed successfully
-Test Source|[FriendsTest]() 
+Test Source|[FriendsTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/FriendsTest.java) 
 
 |UC24|   |
 |---|---|
@@ -390,7 +390,7 @@ Normal Execution Path|1. User selects new profile page
 ||4. System sends data to server
 ||5. Server creates profile
 Test Description| Tests to see that the profile was created successfully
-Test Source|[ProfileTest]() 
+Test Source|[ProfileTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ProfileTest.java) 
 
 |UC25|   |
 |---|---|
@@ -405,7 +405,7 @@ Output:|System displays profile
 Normal Execution Path|1. User enters profile name
 ||2. System loads profile from server or cache and displays it
 Test Description|Tests to see that the profile is loaded
-Test Source|[ProfileTest]() 
+Test Source|[ProfileTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ProfileTest.java) 
 
 |UC26|   |
 |---|---|
@@ -421,7 +421,7 @@ Normal Execution Path|1. UC25 is completed
 ||2. User chooses category
 ||3. System filters inventory by category
 Test Description| Tests to see that the inventory is filtered by category
-Test Source|[SearchInventoryTest]()
+Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/SearchInventoryTest.java)
 
 |UC27|   |
 |---|---|
@@ -437,13 +437,13 @@ Normal Execution Path|1. UC25 is completed
 ||2. User enters query
 ||3. System filters inventory by query
 Test Description|Tests to see that the inventory is filtered by textual query
-Test Source|[SearchInventoryTest]()
+Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/SearchInventoryTest.java)
 
 |UC28|   |
 |---|---|
 |Use case name:| View item or items in personal inventory
 |Triggering event:| Owner wants to view list of items in his/her inventory and be able to see details of some items.
-|Brief description:| Allows user to view all items contained in thier own inventory and to view details of specific items.
+|Brief description:| Allows user to view all items contained in their own inventory and to view details of specific items.
 |Actors:|User, system
 |Preconditions:| User wants to view inventory
 |Postconditions:| Inventory information displayed on view
@@ -461,7 +461,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |---|---|
 |Use case name:| Add item to inventory
 |Triggering event:| Owner wants to add an item to inventory.
-|Brief description:| Allows user to easily add new items to thier inventory
+|Brief description:| Allows user to easily add new items to their inventory
 |Actors:|User, system
 |Preconditions:| User wants to add an item to inventory
 |Postconditions:| Inventory updated with new item added
@@ -495,7 +495,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |---|---|
 |Use case name:| Delete item from inventory
 |Triggering event:| Owner wants to delete an item from inventory.
-|Brief description:| Allows user to delete an item from thier inventory.
+|Brief description:| Allows user to delete an item from their inventory.
 |Actors:|User, system
 |Preconditions:| User wants to remove an item from inventory. Item to remove exists in inventory.
 |Postconditions:| Item no longer exists in inventory.
