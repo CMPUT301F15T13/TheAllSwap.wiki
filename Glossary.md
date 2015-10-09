@@ -9,6 +9,7 @@
 
 
 ### Trade
+A **trade** is a exchange **things** between **borrower** and **owner**. More specifically, when an **owner** accepts a **borrower's** **offer**
 
 ### Transaction
 
