@@ -109,7 +109,7 @@ Normal Execution Path|1. User selects photographs from the local dictionary.
 ||3. System searches for the item.
 ||4. System attaches photographs to that item. 
 Test Description| Test if photographs have been attached to items.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
+Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC7|   |
 |---|---|
@@ -126,7 +126,7 @@ Normal Execution Path|1. User selects an item from inventory.
 ||3. System reads the attached photographs.
 ||4. User sees the attached photographs. 
 Test Description| Test if the photographs have been correctly shown.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
+Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC8|   |
 |---|---|
@@ -143,7 +143,7 @@ Normal Execution Path|1. User selects an item from inventory.
 ||3. System deletes the attached photographs.
 ||4. User can not see the attached photographs. 
 Test Description| Test if the photographs have been correctly deleted.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
+Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC9|   |
 |---|---|
@@ -159,7 +159,7 @@ Normal Execution Path|1. System check the uploaded image file.
 ||2. System checks the size of the image file.
 ||3. System deletes the oversized image file.
 Test Description| Test if system ignores the oversized image files while uploading.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographOfItemsTest.java) 
+Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC10|   |
 |---|---|
@@ -177,7 +177,7 @@ Normal Execution Path|1. User selects photographs for an item.
 ||4. System enable/disable the download option of the photograph.
 ||5. Borrower can/can't download photographs of that item.
 Test Description| Test if system is able to download images once the download option has been disabled.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
+Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC11|   |
 |---|---|
