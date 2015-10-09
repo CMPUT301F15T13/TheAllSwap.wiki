@@ -18,6 +18,8 @@ A **trade** is a exchange **things** between **borrower** and **owner**. More sp
 ### User
 A user is defined as a person who can use and operate the application. The user is able to **trade, edit profile, view self and friends' inventory**
 
+A user (computing) is a person or software using an information system (https://en.wikipedia.org/wiki/User)
+
 ### Owner
 An **owner** is a **user** that has **thing** that a **friend** want to **trade**
 ### Borrower
