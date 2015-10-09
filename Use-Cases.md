@@ -27,7 +27,7 @@ Test Source |[AddItemTest]()
 
 |UC2|   |
 |---|---|
-|Use case name:| Check if offline created item is successfully pushed.
+|Use case name:| offline created item is successfully pushed.
 |Triggering event:|internet reconnected with offline item created.
 |Brief description:|user can created an item offline and when internet is back the item will be pushed through internet
 |Actors:|User, system, server
