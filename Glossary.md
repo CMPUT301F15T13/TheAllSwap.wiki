@@ -6,7 +6,7 @@
 
 ### Item
 
-### Owner
+
 
 ### Trade
 
@@ -15,9 +15,10 @@
 ### User
 A user is defined as a person who can use and operate the application. The user is able to **trade, edit profile, view self and friends' inventory**
 
+### Owner
+An **owner** is a **user** that has **thing** that a **friend** want to **trade**
 ### Borrower
 A borrower is also a user, but a borrower can only **'borrow' <things>** from friends.
 
 ### Friends
-
-
+A **friend** is created by a **user** by searching this **friend**'s user name.
