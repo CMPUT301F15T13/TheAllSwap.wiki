@@ -143,7 +143,7 @@ Normal Execution Path|1. User selects an item from inventory.
 ||3. System deletes the attached photographs.
 ||4. User can not see the attached photographs. 
 Test Description| Test if the photographs have been correctly deleted.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographOfItemsTest.java) 
+Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC9|   |
 |---|---|
