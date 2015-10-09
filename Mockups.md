@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Mock-ups.pnghttps://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Mock-ups.png)
+![This is Project mockups for project part 2 on date Oct 9th, 2015](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Mock-ups.png)
