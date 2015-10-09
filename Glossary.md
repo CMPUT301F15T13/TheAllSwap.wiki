@@ -13,8 +13,11 @@
 ### Transaction
 
 ### User
+A user is defined as a person who can use and operate the application. The user is able to **trade, edit profile, view self and friends' inventory**
 
 ### Borrower
+A borrower is also a user, but a borrower can only **'borrow' <things>** from friends.
 
+### Friends
 
 
