@@ -177,7 +177,7 @@ Normal Execution Path|1. User selects photographs for an item.
 ||4. System enable/disable the download option of the photograph.
 ||5. Borrower can/can't download photographs of that item.
 Test Description| Test if system is able to download images once the download option has been disabled.
-Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographOfItemsTest.java) 
+Test Source |[PhotographOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
 |UC11|   |
 |---|---|
