@@ -58,7 +58,7 @@ Normal Execution Path|1. User opens create a trade page with internet is off
 ||4. System save trades information locally.
 Test Description| Tests after adding trades without internet connection.
 ||Tests adding trades are saved locally.
-Test Source |[AddTradesTest]() 
+Test Source |[AddTradesTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/UserOfflineTradingTest.java) 
 
 |UC4|   |
 |---|---|
