@@ -437,4 +437,73 @@ Normal Execution Path|1. UC25 is completed
 ||2. User enters query
 ||3. System filters inventory by query
 Test Description|Tests to see that the inventory is filtered by textual query
-Test Source|[SearchInventoryTest]() 
+Test Source|[SearchInventoryTest]()
+
+|UC28|   |
+|---|---|
+|Use case name:| View item or items in personal inventory
+|Triggering event:| Owner wants to view list of items in his/her inventory and be able to see details of some items.
+|Brief description:| Allows user to view all items contained in thier own inventory and to view details of specific items.
+|Actors:|User, system
+|Preconditions:| User wants to view inventory
+|Postconditions:| Inventory information displayed on view
+|Input:| User requests inventory view through pressing button on UI
+|Output:| List of items in inventory displayed on screen, details of selected item displayed if applicable
+|Normal Execution Path|1. User opens view inventory page
+||2. System displays list of items to screen
+||3. User can select item
+||4. System displays additional item details underneath on same screen. User can continue scrolling and viewing other inventory items.
+|Test Description| Tests information retrived from Inventory
+Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+
+|UC29|   |
+|---|---|
+|Use case name:| Add item to inventory
+|Triggering event:| Owner wants to add an item to inventory.
+|Brief description:| Allows user to easily add new items to thier inventory
+|Actors:|User, system
+|Preconditions:| User wants to add an item to inventory
+|Postconditions:| Inventory updated with new item added
+|Input:| Button pressed to navigate to add item screen
+|Output:| new item added to inventory. Leaves add item screen.
+|Normal Execution Path|1. User opens view inventory page
+||2. Users presses add item button
+||3. User enters name of new item. User may also add other details now or later.
+||4. User presses confirm add button. System adds item to inventory.
+|Test Description| Tests items are added to inventory
+Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+
+|UC30|   |
+|---|---|
+|Use case name:| Edit item in inventory
+|Triggering event:| Owner wants to edit an item in inventory.
+|Brief description:| Allows user to change information stored about an item in inventory
+|Actors:|User, system
+|Preconditions:| User wants to change details about an item. Item exists in inventory.
+|Postconditions:| Item information changed in inventory.
+|Input:| New information added to edit item screen fields.
+|Output:| Information in item changed. Details in inventory view for item changed to new values.
+|Normal Execution Path|1. User opens view inventory page.
+||2. Users opens edit item page.
+||3. User enters any changes to details about an item. Presses confirm.
+||4. System changes item information.
+|Test Description| Tests ability to change item information in inventory.
+Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+
+|UC31|   |
+|---|---|
+|Use case name:| Delete item from inventory
+|Triggering event:| Owner wants to delete an item from inventory.
+|Brief description:| Allows user to delete an item from thier inventory.
+|Actors:|User, system
+|Preconditions:| User wants to remove an item from inventory. Item to remove exists in inventory.
+|Postconditions:| Item no longer exists in inventory.
+|Input:| Item to delete
+|Output:| Inventory without item in it.
+|Normal Execution Path|1. User opens view inventory page.
+||2. Users selects item to delete. 
+||3. User presses delete button. Clicks yes on confirm dialog.
+||4. System removes item from inventory.
+|Test Description| Tests removal from inventory.
+Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+
