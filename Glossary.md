@@ -1,7 +1,7 @@
 # This is the Glossary Page for project part 2 on Oct 9th, 2015
 
 ### Cache
-
+**Cache** stores recently used information so that it can be quickly accessed at a later time. (Here, it mainly refers to disk **cache**) http://techterms.com/definition/cache
 ### Inventory
 
 ### Item
