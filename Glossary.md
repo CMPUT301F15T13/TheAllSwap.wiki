@@ -1,8 +1,12 @@
 # This is the Glossary Page for project part 2 on Oct 9th, 2015
 
 ### Cache
+
 **Cache** stores recently used information so that it can be quickly accessed at a later time. (Cited from http://techterms.com/definition/cache) Here, it mainly refers to disk **cache**.
+
 ### Inventory
+
+A complete list of the things that are in a place.(cited from http://www.merriam-webster.com/dictionary/inventory)
 
 ### Item
 An item is the components in users' **inventory**.
