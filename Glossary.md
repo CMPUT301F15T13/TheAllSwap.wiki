@@ -35,3 +35,7 @@ A borrower is also a user, but a borrower can only **'borrow' things** from frie
 
 ### Friends
 A **friend** is created by a **user** by searching this **friend**'s user name.
+
+###Offer
+
+to make (something) available : to provide or supply (something). (cited from http://www.merriam-webster.com/dictionary/offer)
