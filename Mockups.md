@@ -1,1 +1,1 @@
-this is a page for mock-ups.
+![](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Mock-ups.pnghttps://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/Mock-ups.png)
