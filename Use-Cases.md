@@ -453,7 +453,8 @@ Test Source|[SearchInventoryTest]()
 ||2. System displays list of items to screen
 ||3. User can select item
 ||4. System displays additional item details underneath on same screen. User can continue scrolling and viewing other inventory items.
-|Test Description| Tests information retrived from Inventory
+|Test Description| Tests information retrieved from Inventory
+|| Tests that you can view your own un-shared items in Inventory
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
 |UC29|   |
