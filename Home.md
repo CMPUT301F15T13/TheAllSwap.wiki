@@ -25,3 +25,4 @@
 
 *Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly LICENSE your project.
 * **[License Page](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/LICENSE)**
+* **[Glossary](https://github.com/CMPUT301F15T13/TheAllSwap/wiki/Glossary)**
