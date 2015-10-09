@@ -5,7 +5,7 @@
 ### Inventory
 
 ### Item
-
+An item is 
 
 
 ### Trade
@@ -14,6 +14,8 @@ Trade involves the transfer of the ownership of goods or services from one perso
 A **trade** is a exchange **things** between **borrower** and **owner**. More specifically, when an **owner** accepts a **borrower's** **offer**
 
 ### Transaction
+An agreement between a buyer and a seller to exchange goods, services or financial instruments. (cited from http://www.investopedia.com/terms/t/transaction.asp)
+when a **trade** is completed, we say there is a **transaction**
 
 ### User
 A user is defined as a person who can use and operate the application. The user is able to **trade, edit profile, view self and friends' inventory**
@@ -23,7 +25,7 @@ A user (computing) is a person or software using an information system (https://
 ### Owner
 An **owner** is a **user** that has **thing** that a **friend** want to **trade**
 ### Borrower
-A borrower is also a user, but a borrower can only **'borrow' \<things\>** from friends.
+A borrower is also a user, but a borrower can only **'borrow' things** from friends.
 
 ### Friends
 A **friend** is created by a **user** by searching this **friend**'s user name.
