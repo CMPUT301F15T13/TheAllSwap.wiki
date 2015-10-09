@@ -212,3 +212,129 @@ Normal Execution Path|1. User enters the new information of his/her profile.
 ||4. User's profile has been edited.
 Test Description| Test if user's name has been edited.
 Test Source |[ConfigurationTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ConfigurationTest.java) 
+
+|UC13|   |
+|---|---|
+|Use case name:| User proposing a trade with a friend.
+|Participating Actors:|User and friend.
+|Goal:|To make a trade between two people.
+|Trigger:|User decides to create a trade offer.
+|Preconditions:|User has item being offered and friend has the desired item(s).
+|Postconditions:|The trade proposal is created.
+Basic Flow: |1. User chooses to make a new trade with a friend.
+||2. System presents the items that both parties have to trade.
+||3. User wants to look at their own items.
+||4. System returns which items the user has.
+||5. User chooses which item they would like to trade.
+||6. System marks item as "to be traded".
+||7. User wants to look at friend's items.
+||8. System returns which items the friend has.
+||9. User selects which items (or none) that they would like.
+||10. System marks item(s) as "to be traded".
+||11. User confirms trade offer.
+||12. System sends offer to friend.
+
+|UC14|   |
+|---|---|
+|Use case name:| User is notified of trade offers.
+|Participating Actors:|User.
+|Goal:|Notification to user is sent when offer is made.
+|Trigger:|A borrower makes an offer.
+|Preconditions:|Borrower has made an offer.
+|Postconditions:|User is notified of the offer.
+Basic Flow: |1. User checks for notifications.
+||2. System returns trade offer from borrower.
+
+|UC15|   |
+|---|---|
+|Use case name:| User can accept or decline trade offer.
+|Participating Actors:|User and borrower.
+|Goal:|User accepts or declines the offer.
+|Trigger:|User was notified of an offer.
+|Preconditions:|Borrower has made an offer and the user was notified.
+|Postconditions:|User has accepted or declined the offer.
+Basic Flow: |1. User requests information of trade offer.
+||2. System returns the details of the offer.
+||3. User chooses to accept or decline.
+||4. System registers choice and sends notification to borrower.
+
+|UC16|   |
+|---|---|
+|Use case name:| User can propose counter-offer after declining initial offer.
+|Participating Actors:|User and borrower.
+|Goal:|User can modify decline offer.
+|Trigger:|User declined previous offer but wants to counter-offer.
+|Preconditions:|User declined original offer.
+|Postconditions:|Borrower is notified of new offer.
+Basic Flow: |1. User declines offer.
+||2. System queries whether the user would like to make a counter-offer.
+||3. User chooses yes.
+||4. System returns trade window with original offer items.
+||5. User changes their or the borrower's item(s) in the offer.
+||6. System checks that these items exist and marks them for trade.
+||7. User confirms new offer proposal.
+||8. System sends notification to borrower of new offer.
+
+|UC17|   |
+|---|---|
+|Use case name:| User can edit trade.
+|Participating Actors:|User and friend.
+|Goal:|When making an offer or counter-offer the user can edit the trade.
+|Trigger:|User is making an offer or counter-offer.
+|Preconditions:|An offer or counter-offer was being made.
+|Postconditions:|The trade has been edited.
+Basic Flow: |1. User chooses to edit trade (adding/removing items from either owner or borrower).
+||2. System checks that items exist in either the user's or friend's inventory.
+||3. User confirms choices.
+||4. System modifies the old deal.
+
+|UC18|   |
+|---|---|
+|Use case name:| User can delete trade while composing offer or counter-offer.
+|Participating Actors:|User.
+|Goal:|Offers and counter-offers can be deleted.
+|Trigger:|An offer or counter-offer was being proposed and the user chooses to delete it.
+|Preconditions:|User was making an offer or counter-offer.
+|Postconditions:|Offer/counter-offer is deleted.
+Basic Flow: |1. User chooses to delete offer/counter-offer being made.
+||2. System deletes the offer/counter-offer.
+
+|UC19|   |
+|---|---|
+|Use case name:| When deal is accepted both borrower and owner are emailed relevant information.
+|Participating Actors:|User and friend.
+|Goal:|User and friend are notified of accepted trade and relevant information.
+|Trigger:|An offer has been made to the user.
+|Preconditions:|An offer was made.
+|Postconditions:|Borrower and owner are notified and emailed appropriate information.
+Basic Flow: |1. User chooses to accept the trade.
+||2. System prompts user for any extra comments on continuing the trade.
+||3. User chooses to add comments or not and confirms acceptance.
+||4. System sends an email to both borrower and owner with relevant information.
+
+|UC20|   |
+|---|---|
+|Use case name:| User can browse all past and current trades involving them.
+|Participating Actors:|User.
+|Goal:|For the user to browse all current and past trades they were involved in.
+|Trigger:|User wishes to see deal history.
+|Preconditions:|User has been involved in trade deals.
+|Postconditions:|Use can see all past and current trades involving them.
+Basic Flow: |1. User asks system for past and current trade deal information.
+||2. System returns trade deals the user has been or is involved in.
+||3. User selects specific deal.
+||4. System returns relevant information to that deal.
+
+|UC21|   |
+|---|---|
+|Use case name:| User can browse all trades they were involved in and offered.
+|Participating Actors:|User.
+|Goal:|User can see all trades they were involved in or offered.
+|Trigger:|User wishes to see deal/offer history.
+|Preconditions:|User has been involved in trade deals or offers.
+|Postconditions:|Use can see all relevant information for trade deals and offers.
+Basic Flow: |1. User asks system for past and current trade deal information as well as offers.
+||2. System returns the relevant information on offers and trades.
+||3. User selects a trade or offer.
+||4. System returns the relevant information from that trade or offer.
+
