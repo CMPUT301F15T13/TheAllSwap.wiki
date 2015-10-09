@@ -338,3 +338,103 @@ Basic Flow: |1. User asks system for past and current trade deal information as 
 ||3. User selects a trade or offer.
 ||4. System returns the relevant information from that trade or offer.
 
+|UC22|   |
+|---|---|
+|Use case name:|Add Friend
+|Triggering event:|User wants to add a friend
+|Brief description:|Allows user to add a friend
+|Actors:|User, system, server
+|Preconditions:|User must have an account
+|Postconditions:|User can add a friend
+|Input:|User inputs a friend to add
+Output:|Friend is added to account and system confirms it
+Normal Execution Path|1. User opens friends page
+||2. System loads list of friends from server
+||3. User enters the name of the friend and confirms
+||4. System sends name to server
+||5. Server adds friend to profile.
+Test Description| Tests to see that the friend was added successfully
+Test Source|[FriendsTest]() 
+
+|UC23|   |
+|---|---|
+|Use case name:|Remove Friend 
+|Triggering event:|User wants to remove a friend
+|Brief description:|Allows user to remove a friend
+|Actors:|User, system, server
+|Preconditions:|User must have an account and at least one friend added
+|Postconditions:|User can remove a friend
+|Input:|User inputs a friend to remove
+Output:|System confirms friend is removed
+Normal Execution Path|1. User opens friends page
+||2. System loads list of friends from server
+||3. User enters the name of the friend and confirms
+||4. System sends name to server
+||5. Server removes friend from profile
+Test Description| Tests to see that the friend was removed successfully
+Test Source|[FriendsTest]() 
+
+|UC24|   |
+|---|---|
+|Use case name:|Create a profile
+|Triggering event:|User wants to create an account to use the service
+|Brief description:|Allows user to create a profile
+|Actors:|User, system, server
+|Preconditions:|User must be online
+|Postconditions:|User can create a profile
+|Input:|User inputs profile information (contact info, city)
+Output:|Server creates profile
+Normal Execution Path|1. User selects new profile page
+||2. System loads page from server and displays it
+||3. User inputs information required
+||4. System sends data to server
+||5. Server creates profile
+Test Description| Tests to see that the profile was created successfully
+Test Source|[ProfileTest]() 
+
+|UC25|   |
+|---|---|
+|Use case name:|View a profile
+|Triggering event:|User wants to view a profile
+|Brief description:|Allows user to view a profile
+|Actors:|User, system, server
+|Preconditions:|Profile must exist
+|Postconditions:|User can view a profile
+|Input:|User enters the name of a profile to view
+Output:|System displays profile
+Normal Execution Path|1. User enters profile name
+||2. System loads profile from server or cache and displays it
+Test Description|Tests to see that the profile is loaded
+Test Source|[ProfileTest]() 
+
+|UC26|   |
+|---|---|
+|Use case name:|Search/browse friend's inventory by category
+|Triggering event:|User wants to search/browse the inventory of a friend by category
+|Brief description:|Allows user to search/browse the inventory of a friend by category
+|Actors:|User, system, server
+|Preconditions:|User's profile must exist with friend added
+|Postconditions:|User can browse friend's inventory by category
+|Input:|User chooses a category
+Output:|System displays inventory by category
+Normal Execution Path|1. UC25 is completed
+||2. User chooses category
+||3. System filters inventory by category
+Test Description| Tests to see that the inventory is filtered by category
+Test Source|[SearchInventoryTest]()
+
+|UC27|   |
+|---|---|
+|Use case name:|Search inventory by textual query
+|Triggering event:|User wants to search the inventory of a friend by textual query
+|Brief description:|Allows user to search the inventory of a friend by textual query
+|Actors:|User, system, server
+|Preconditions:|User's profile must exist with friend added
+|Postconditions:|User can search by textual query
+|Input:|User enters a textual query
+Output:|System displays result of text search of inventory
+Normal Execution Path|1. UC25 is completed
+||2. User enters query
+||3. System filters inventory by query
+Test Description|Tests to see that the inventory is filtered by textual query
+Test Source|[SearchInventoryTest]() 
