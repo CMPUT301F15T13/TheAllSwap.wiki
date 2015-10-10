@@ -26,3 +26,52 @@
 *Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly LICENSE your project.
 * **[License Page](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/LICENSE)**
 * **[Glossary](https://github.com/CMPUT301F15T13/TheAllSwap/wiki/Glossary)**
+
+### 4. Address Feedback
+
+* Requirement specification:
+1. Satisfactory. It would be useful to associate the use case number from the project page with each of your written use cases. Some of your use cases are missing unit tests.
+2. some of the user stories do not have use cases
+3. Some of your unit tests are written with many comments and not code. For your
+4. unit tests, you do not need working unit tests. You are supposed to write code that looks like it would test what you want. But, your current code says what you want in the comment, instead of in code.
+  For example,
+  In addItemtest you have;
+    public void testNewItemCreated(){
+        assertTrue(testIsOffline());
+        //TODO: creating item offline;
+        //TODO: reconnect internet;
+        assertTrue(testIsOnline());
+    //TODO: get result while online
+    //TODO: check if new result and item created when offline is equal.
+    }
+    But a unit test should look like:
+    public void testNewItemCreated(){
+        //TODO: creating item offline;
+    Item item = new Item('itemname', 'item detail1', 'other item detail');
+    ArrayList<Item> userItems = new ArrayList<Item>();
+    userItems.add(item);
+    boolean canConnect = NetworkConnector.tryConnect();
+    assertFalse(canConnect);
+    if (not canConnect) {
+      dataStorer.saveItems(userItems);
+    }
+    assertTrue(dataStorer.getItemNumber(0) == item);
+    }
+
+    So, the code above will certainly not run! But, it shows you what the test
+    is going to do with your objects. As well, it gives you a rough idea of how
+    you may write your code to fulfill the use cases. Since, you have use cases
+    per user requirement. (The PhotographsOfItemsTest is a better one compared
+    to addItemTest.)
+
+UI mockup + storyboard:
+   -Excellent
+   
+Release planning:
+   -Good, you need to plan for the remaining use cases too! Also, you may want
+   to add in the use case numbers. So, you can refer the task right to
+   Dr. Hindle's use case list. Then, if the use cases change during the
+   semester you can find which one to update quickly.
+   
+Glossary:
+   -Excellent
