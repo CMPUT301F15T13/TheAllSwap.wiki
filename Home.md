@@ -65,14 +65,14 @@
     per user requirement. (The PhotographsOfItemsTest is a better one compared
     to addItemTest.)
 
-UI mockup + storyboard:
+* UI mockup + storyboard:
    -Excellent
    
-Release planning:
+* Release planning:
    -Good, you need to plan for the remaining use cases too! Also, you may want
    to add in the use case numbers. So, you can refer the task right to
    Dr. Hindle's use case list. Then, if the use cases change during the
    semester you can find which one to update quickly.
    
-Glossary:
+* Glossary:
    -Excellent
