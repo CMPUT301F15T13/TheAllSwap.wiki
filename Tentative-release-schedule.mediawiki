@@ -73,3 +73,19 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |-
 |As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.||❌
 |}
+
+{|!! Offline Behaviour!!
+|-
+|As an owner, I want to make inventory items while offline, and push changes once I get connectivity.||❌
+|-
+|As a borrower, I want to make trades while offline, and push changes online once I get connectivity.||❌
+|-
+|As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.||❌
+|}
+
+{|!! Configuration!!
+|-
+|As a user, I should be able to specify if I download images or not.||❌
+|-
+|As a user, I should be to edit my profile.||❌
+|}
