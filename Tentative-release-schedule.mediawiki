@@ -60,3 +60,16 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |-
 |As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.||❌
 |}
+
+{|!! Photographs of Items!!
+|-
+|As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.||❌
+|-
+|As an owner, I want to view any attached photograph for an item.||❌
+|-
+|As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.||❌
+|-
+|As a sysadmin, I want each receipt image file to be under 65536 bytes in size.||❌
+|-
+|As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.||❌
+|}
