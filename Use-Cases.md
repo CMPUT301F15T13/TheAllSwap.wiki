@@ -457,7 +457,7 @@ Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/t
 || Tests that you can view your own un-shared items in Inventory
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
-|UC29| US01.01.01 |
+|UC29| US01.01.01, US01.07.01 |
 |---|---|
 |Use case name:| Add item to inventory
 |Triggering event:| Owner wants to add an item to inventory.
@@ -469,12 +469,12 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |Output:| new item added to inventory. Leaves add item screen.
 |Normal Execution Path|1. User opens view inventory page
 ||2. Users presses add item button
-||3. User enters name of new item. User may also add other details now or later.
+||3. User enters name of new item. User may also add other details now or later. (Does not require a lot of input to create an item. An easy few clicks process.)
 ||4. User presses confirm add button. System adds item to inventory.
 |Test Description| Tests items are added to inventory
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
-|UC30| US01.04.01, US01.01.01 |
+|UC30| US01.04.01, US01.01.01, US01.06.01 |
 |---|---|
 |Use case name:| Edit item in inventory
 |Triggering event:| Owner wants to edit an item in inventory.
@@ -486,7 +486,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |Output:| Information in item changed. Details in inventory view for item changed to new values.
 |Normal Execution Path|1. User opens view inventory page.
 ||2. Users opens edit item page.
-||3. User enters any changes to details about an item. Presses confirm.
+||3. User enters any changes to details about an item. As part of these details a user can set an item to have one of ten categories. Presses confirm.
 ||4. System changes item information.
 |Test Description| Tests ability to change item information in inventory.
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
