@@ -275,7 +275,7 @@ Basic Flow: |1. User declines offer.
 ||7. User confirms new offer proposal.
 ||8. System sends notification to borrower of new offer.
 
-|UC17|   |
+|UC17| US01.03.01 |
 |---|---|
 |Use case name:| User can edit trade.
 |Participating Actors:|User and friend.
@@ -284,7 +284,7 @@ Basic Flow: |1. User declines offer.
 |Preconditions:|An offer or counter-offer was being made.
 |Postconditions:|The trade has been edited.
 Basic Flow: |1. User chooses to edit trade (adding/removing items from either owner or borrower).
-||2. System checks that items exist in either the user's or friend's inventory.
+||2. System checks that items exist in either the user's or friend's inventory. Items in user's inventory that are not shared can still be viewed and added, un-shared items do not appear in friend's inventory.
 ||3. User confirms choices.
 ||4. System modifies the old deal.
 
@@ -439,7 +439,7 @@ Normal Execution Path|1. UC25 is completed
 Test Description|Tests to see that the inventory is filtered by textual query
 Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/SearchInventoryTest.java)
 
-|UC28|   |
+|UC28| US01.02.01, US01.03.01 |
 |---|---|
 |Use case name:| View item or items in personal inventory
 |Triggering event:| Owner wants to view list of items in his/her inventory and be able to see details of some items.
@@ -457,7 +457,7 @@ Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/t
 || Tests that you can view your own un-shared items in Inventory
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
-|UC29|   |
+|UC29| US01.01.01 |
 |---|---|
 |Use case name:| Add item to inventory
 |Triggering event:| Owner wants to add an item to inventory.
@@ -474,7 +474,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |Test Description| Tests items are added to inventory
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
-|UC30|   |
+|UC30| US01.04.01, US01.01.01 |
 |---|---|
 |Use case name:| Edit item in inventory
 |Triggering event:| Owner wants to edit an item in inventory.
@@ -491,7 +491,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 |Test Description| Tests ability to change item information in inventory.
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
 
-|UC31|   |
+|UC31| US01.05.01 |
 |---|---|
 |Use case name:| Delete item from inventory
 |Triggering event:| Owner wants to delete an item from inventory.
@@ -506,4 +506,4 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 ||3. User presses delete button. Clicks yes on confirm dialog.
 ||4. System removes item from inventory.
 |Test Description| Tests removal from inventory.
-Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java) 
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java)
