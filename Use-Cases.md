@@ -1,7 +1,7 @@
 ## Exception Paths
 |Name|Exception Path|
 |----|--------------|
-|EP1|1.There are no item found 
+|EP1|1.There are no items found 
 |   |1.1 System displays to user “No Item to display”|
 |EP2|1.Server is down
 |   |1.1 System displays to user "Cant connect to server"*|
