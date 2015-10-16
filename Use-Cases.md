@@ -94,9 +94,9 @@ Normal Execution Path|1. User watch a list of friends inventory
 Test Description| Tests after browsing the friends' inventory, test if cached list is same as those browsed before.
 Test Source |[Pre-browsed friends' inventory list]() 
 
-|UC6|   |
+|UC6|US06.01.01|
 |---|---|
-|Use case name:| Photographs of Items - Optionally attach photographs of items.
+|Use case name:| Optionally attach photographs of items.
 |Triggering event:|User wants to attach photographs of items.
 |Brief description:|User can optionally attach photographs while uploading items.
 |Actors:|User, system
@@ -111,9 +111,9 @@ Normal Execution Path|1. User selects photographs from the local dictionary.
 Test Description| Test if photographs have been attached to items.
 Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
-|UC7|   |
+|UC7|US06.02.01|
 |---|---|
-|Use case name:| Photographs of Items - View any attached photographs for an item.
+|Use case name:| View any attached photographs for an item.
 |Triggering event:|User wants to view the attached photographs for an item.
 |Brief description:|User can view any attached photographs for an item.
 |Actors:|User, system
@@ -128,9 +128,9 @@ Normal Execution Path|1. User selects an item from inventory.
 Test Description| Test if the photographs have been correctly shown.
 Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
-|UC8|   |
+|UC8|US06.03.01|
 |---|---|
-|Use case name:| Photographs of Items - Delete any attached photographs for an item.
+|Use case name:| Delete any attached photographs for an item.
 |Triggering event:|User wants to delete the attached photographs for an item.
 |Brief description:|User can delete any attached photographs for an item.
 |Actors:|User, system
@@ -145,9 +145,9 @@ Normal Execution Path|1. User selects an item from inventory.
 Test Description| Test if the photographs have been correctly deleted.
 Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
-|UC9|   |
+|UC9|US06.04.01|
 |---|---|
-|Use case name:| Photographs of Items - Check if receipt image files are under 65536 bytes in size.
+|Use case name:| Check if receipt image files are under 65536 bytes in size.
 |Triggering event:|System checks receipt image files.
 |Brief description:|System can check if receipt image files are under 65536 bytes.
 |Actors:|System
@@ -161,9 +161,9 @@ Normal Execution Path|1. System check the uploaded image file.
 Test Description| Test if system ignores the oversized image files while uploading.
 Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
-|UC10|   |
+|UC10|US06.05.01|
 |---|---|
-|Use case name:| Photographs of Items - Enable/disable photograph download.
+|Use case name:| Enable/disable photograph download.
 |Triggering event:|User wants to enable/disable photograph download.
 |Brief description:|User can enable/disable photograph download.
 |Actors:|User, system, borrower
@@ -179,7 +179,7 @@ Normal Execution Path|1. User selects photographs for an item.
 Test Description| Test if system is able to download images once the download option has been disabled.
 Test Source |[PhotographsOfItemsTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/PhotographsOfItemsTest.java) 
 
-|UC11|   |
+|UC11|US10.01.01|
 |---|---|
 |Use case name:| Configuration - Specify if the images have been downloaded or not.
 |Triggering event:|User wants to specify if he/she downloads images or not.
@@ -196,7 +196,7 @@ Normal Execution Path|1. User selects images to download.
 Test Description| Test if system has the downloaded images in local dictionary.
 Test Source |[ConfigurationTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ConfigurationTest.java) 
 
-|UC12|   |
+|UC12|US10.02.01|
 |---|---|
 |Use case name:| Configuration - Edit user profile.
 |Triggering event:|User wants to edit his/her profile.
