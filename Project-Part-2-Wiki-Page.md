@@ -1,1 +1,1 @@
-this is project part 2 wiki
+this is project part 2 wiki and Wiki home page will be changed to Part Three.
