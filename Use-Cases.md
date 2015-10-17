@@ -213,7 +213,7 @@ Normal Execution Path|1. User enters the new information of his/her profile.
 Test Description| Test if user's name has been edited.
 Test Source |[ConfigurationTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ConfigurationTest.java) 
 
-|UC13|   |
+|UC13|US04.02.01|
 |---|---|
 |Use case name:| User proposing a trade with a friend.
 |Participating Actors:|User and friend.
@@ -233,8 +233,9 @@ Basic Flow: |1. User chooses to make a new trade with a friend.
 ||10. System marks item(s) as "to be traded".
 ||11. User confirms trade offer.
 ||12. System sends offer to friend.
+Test Source |[hasItem test, to be traded test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java) 
 
-|UC14|   |
+|UC14|US04.02.01|
 |---|---|
 |Use case name:| User is notified of trade offers.
 |Participating Actors:|User.
@@ -244,8 +245,9 @@ Basic Flow: |1. User chooses to make a new trade with a friend.
 |Postconditions:|User is notified of the offer.
 Basic Flow: |1. User checks for notifications.
 ||2. System returns trade offer from borrower.
+Test Source |[isNotified test, notify test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC15|   |
+|UC15|US04.03.01|
 |---|---|
 |Use case name:| User can accept or decline trade offer.
 |Participating Actors:|User and borrower.
@@ -257,8 +259,9 @@ Basic Flow: |1. User requests information of trade offer.
 ||2. System returns the details of the offer.
 ||3. User chooses to accept or decline.
 ||4. System registers choice and sends notification to borrower.
+Test Source |[isAccepted test, acceptOffer test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC16|   |
+|UC16|US04.04.01|
 |---|---|
 |Use case name:| User can propose counter-offer after declining initial offer.
 |Participating Actors:|User and borrower.
@@ -274,8 +277,9 @@ Basic Flow: |1. User declines offer.
 ||6. System checks that these items exist and marks them for trade.
 ||7. User confirms new offer proposal.
 ||8. System sends notification to borrower of new offer.
+Test Source |[addItem test, deleteItem test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC17| US01.03.01 |
+|UC17|US04.05.01|
 |---|---|
 |Use case name:| User can edit trade.
 |Participating Actors:|User and friend.
@@ -287,8 +291,9 @@ Basic Flow: |1. User chooses to edit trade (adding/removing items from either ow
 ||2. System checks that items exist in either the user's or friend's inventory. Items in user's inventory that are not shared can still be viewed and added, un-shared items do not appear in friend's inventory.
 ||3. User confirms choices.
 ||4. System modifies the old deal.
+Test Source |[addItem test, deleteItem test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC18|   |
+|UC18|US04.06.01|
 |---|---|
 |Use case name:| User can delete trade while composing offer or counter-offer.
 |Participating Actors:|User.
@@ -298,8 +303,9 @@ Basic Flow: |1. User chooses to edit trade (adding/removing items from either ow
 |Postconditions:|Offer/counter-offer is deleted.
 Basic Flow: |1. User chooses to delete offer/counter-offer being made.
 ||2. System deletes the offer/counter-offer.
+Test Source |[deleteOffer test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC19|   |
+|UC19|US04.07.01|
 |---|---|
 |Use case name:| When deal is accepted both borrower and owner are emailed relevant information.
 |Participating Actors:|User and friend.
@@ -311,8 +317,9 @@ Basic Flow: |1. User chooses to accept the trade.
 ||2. System prompts user for any extra comments on continuing the trade.
 ||3. User chooses to add comments or not and confirms acceptance.
 ||4. System sends an email to both borrower and owner with relevant information.
+Test Source |[notify test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC20|   |
+|UC20|US04.08.01|
 |---|---|
 |Use case name:| User can browse all past and current trades involving them.
 |Participating Actors:|User.
@@ -324,8 +331,9 @@ Basic Flow: |1. User asks system for past and current trade deal information.
 ||2. System returns trade deals the user has been or is involved in.
 ||3. User selects specific deal.
 ||4. System returns relevant information to that deal.
+Test Source |[viewHistory test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC21|   |
+|UC21|US04.09.01|
 |---|---|
 |Use case name:| User can browse all trades they were involved in and offered.
 |Participating Actors:|User.
@@ -337,6 +345,7 @@ Basic Flow: |1. User asks system for past and current trade deal information as 
 ||2. System returns the relevant information on offers and trades.
 ||3. User selects a trade or offer.
 ||4. System returns the relevant information from that trade or offer.
+Test Source |[viewHistory test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
 |UC22|   |
 |---|---|
