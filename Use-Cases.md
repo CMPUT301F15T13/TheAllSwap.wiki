@@ -7,7 +7,7 @@
 |   |1.1 System displays to user "Cant connect to server"*|
 
 ## Use Cases
-|UC1|   |
+|UC1|US09.01.01|
 |---|---|
 |Use case name:| Create item while offline 
 |Triggering event:|User wants to create items while offline
@@ -25,7 +25,7 @@ Test Description| Tests after adding new item without internet connection.
 ||Tests adding item is saved locally.
 Test Source |[AddItemTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/OfflineUserActivityTest.java) 
 
-|UC2|   |
+|UC2|US09.01.01|
 |---|---|
 |Use case name:| offline created item is successfully pushed.
 |Triggering event:|internet reconnected with offline item created.
@@ -42,7 +42,7 @@ Test Description| Tests after adding new item without internet connection
 ||Tests reconnect internet get new item.
 Test Source |[Re connection item push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/OfflineUserActivityTest.java) 
 
-|UC3|   |
+|UC3|US09.02.01|
 |---|---|
 |Use case name:| Create trade while offline 
 |Triggering event:|User wants to create trades while offline
@@ -60,7 +60,7 @@ Test Description| Tests after adding trades without internet connection.
 ||Tests adding trades are saved locally.
 Test Source |[AddTradesTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/UserOfflineTradingTest.java) 
 
-|UC4|   |
+|UC4|US09.02.01|
 |---|---|
 |Use case name:| Check if offline created trades are successfully pushed.
 |Triggering event:|internet reconnected with offline trades created.
@@ -77,7 +77,7 @@ Test Description| Tests after adding new trades without internet connection
 ||Tests reconnect internet get new trades.
 Test Source |[Re connection trades push test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/UserOfflineTradingTest.java) 
 
-|UC5|   |
+|UC5|US09.03.01|
 |---|---|
 |Use case name:| browse cached list of inventory.
 |Triggering event:|User enter the pre-browsed list of friends' inventory.
@@ -347,7 +347,7 @@ Basic Flow: |1. User asks system for past and current trade deal information as 
 ||4. System returns the relevant information from that trade or offer.
 Test Source |[viewHistory test](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/TradeItemsTest.java)
 
-|UC22|   |
+|UC22|US02.02.01|
 |---|---|
 |Use case name:|Add Friend
 |Triggering event:|User wants to add a friend
@@ -365,7 +365,7 @@ Normal Execution Path|1. User opens friends page
 Test Description| Tests to see that the friend was added successfully
 Test Source|[FriendsTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/FriendsTest.java) 
 
-|UC23|   |
+|UC23|US02.03.01|
 |---|---|
 |Use case name:|Remove Friend 
 |Triggering event:|User wants to remove a friend
@@ -383,7 +383,7 @@ Normal Execution Path|1. User opens friends page
 Test Description| Tests to see that the friend was removed successfully
 Test Source|[FriendsTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/FriendsTest.java) 
 
-|UC24|   |
+|UC24|US02.04.01|
 |---|---|
 |Use case name:|Create a profile
 |Triggering event:|User wants to create an account to use the service
@@ -401,7 +401,7 @@ Normal Execution Path|1. User selects new profile page
 Test Description| Tests to see that the profile was created successfully
 Test Source|[ProfileTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ProfileTest.java) 
 
-|UC25|   |
+|UC25|US02.05.01|
 |---|---|
 |Use case name:|View a profile
 |Triggering event:|User wants to view a profile
@@ -416,7 +416,7 @@ Normal Execution Path|1. User enters profile name
 Test Description|Tests to see that the profile is loaded
 Test Source|[ProfileTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/ProfileTest.java) 
 
-|UC26|   |
+|UC26|US03.01.02|
 |---|---|
 |Use case name:|Search/browse friend's inventory by category
 |Triggering event:|User wants to search/browse the inventory of a friend by category
@@ -432,7 +432,7 @@ Normal Execution Path|1. UC25 is completed
 Test Description| Tests to see that the inventory is filtered by category
 Test Source|[SearchInventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/tree/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/SearchInventoryTest.java)
 
-|UC27|   |
+|UC27|US03.01.03|
 |---|---|
 |Use case name:|Search inventory by textual query
 |Triggering event:|User wants to search the inventory of a friend by textual query
