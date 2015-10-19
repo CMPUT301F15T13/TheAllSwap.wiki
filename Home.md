@@ -1,4 +1,4 @@
-# Welcome to CMPUT301F15T132 Group!
+# Welcome to CMPUT301F15T13 Group!
 
 ## Project Part 3
 ### 1. Requirements Specification:
