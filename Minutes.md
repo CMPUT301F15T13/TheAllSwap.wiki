@@ -41,3 +41,22 @@ For next week: Complete feedback form on eclass about group member contributions
 Soul: Completed the test files and use cases for project part 2. 
 For next week: Respond to feedback, improve test files based on feedback.
 Blockers: 2 midterms in between.
+
+### October 21st, 2015
+
+Welcome all to the third meeting!
+
+Alex: Addressed TA feedback for project part 2. For next time contribute to project part 2.
+No blockers.
+
+Daniel: Since last time I have responded to feedback for the project. For next time I will have contributed to project part 3. Blockers: It is midterm season I have a few coming up .
+
+Eric: Since last time I have responded to feedback, updating the use case wiki to include references to actual project requirement use cases. Aid the group in working towards a completed part 3. I have several midterms in the near future.
+
+Alan: Since last time I have done a bunch of work on the UML for project part 3. I have done some coding to outline our project structure. By next time I will continue to work on coding for the project. 
+Blockers: Has a project for another class due on Tuesday.
+
+Notes: We want to schedule a meeting to discuss details of each part of the model in our UML and out test cases. Meeting scheduled for friday at 5.
+
+
+
