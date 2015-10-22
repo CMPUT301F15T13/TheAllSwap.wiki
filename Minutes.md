@@ -58,5 +58,6 @@ Blockers: Has a project for another class due on Tuesday.
 
 Notes: We want to schedule a meeting to discuss details of each part of the model in our UML and out test cases. Meeting scheduled for friday at 5.
 
+Soul: Since last time I have responded to feedback, updated the use case wiki. For next time I will take look at project part3 and do some coding. Blockers: None.
 
 
