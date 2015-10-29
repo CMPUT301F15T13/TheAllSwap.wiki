@@ -60,4 +60,29 @@ Notes: We want to schedule a meeting to discuss details of each part of the mode
 
 Soul: Since last time I have responded to feedback, updated the use case wiki. For next time I will take look at project part3 and do some coding. Blockers: None.
 
+Stand up minutes October 28th, 2015:
+Eric:Since last time: Not a whole lot, been busy with miterms
+By next time: Start on the gui testing.
+Blockers: Midterm on Tuesday.
+
+Alex:
+Since last time: Blocked by course work
+For next time: Respond to feedback for part 3 and start on part 4
+Blockers: Midterm and a project
+
+Soul:
+Since last time: Blocked by midterms
+For next time:Respond to feedback and start working on part 4.
+Blockers: None
+
+Alan:
+Since last time: Did some coding
+For next time: Start working on part 4
+Blockers: Leaving the country
+
+Daniel:
+Since last time: Blocked by midterms
+For next time: Start working on part 4.
+Blockers none.
+
 
