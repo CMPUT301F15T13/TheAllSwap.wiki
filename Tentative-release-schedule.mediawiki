@@ -3,7 +3,7 @@ By Oct 2nd, the implementation of the project satisfies the following specified 
 |-
 |  As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. || ❌                    
 |-
-|  As an owner, I want to view my inventory and its details.|| ❌
+|  As an owner, I want to view my inventory and its details.|| ✔
 |-
 |  As an owner, I want to view each of my inventory items.|| ❌
 |-
