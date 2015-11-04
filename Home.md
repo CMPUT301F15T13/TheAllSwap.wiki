@@ -5,7 +5,7 @@
 * Object-Oriented Analysis and Design:
   * Document your initial object-oriented analysis and design using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Include detail on key attributes and methods. Include **notes on the use of design patterns among the classes**. Add notes if the purpose of a class or interface is likely not clear to an outsider. The diagram(s) may be reverse engineered from the code, but must be edited, arranged, and selective (not a raw dump). The diagram(s) must be neat and tidy, and drawn well using tools like eUML2 and dia and embedded as image(s) in your team wiki. The diagram(s) will likely evolve.
 
-*  **[UML Class diagram](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/project2UML.png)**
+*  **[UML Class diagram](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/docs/ProjectPart3UML.png)**
 
 ### 2. Address FeedBack:
 * - it is a little undefined how the view will perform the inventory search. But, I assume that is because it was not known how the server will work.
