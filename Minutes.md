@@ -85,4 +85,17 @@ Since last time: Blocked by midterms
 For next time: Start working on part 4.
 Blockers none.
 
+### November 4th, 2015
+
+Alan: Since last time: Addressed part 3 feedback, wrote code for part 4. For next time: Blocked by the Great Firewall. Blockers: Great Firewall.
+
+Alex: Since last time: Blocked by other projects and assignments. For next time: Implement trading and clean some code for part 4, assist where requested. Blockers: Other project.
+
+Daniel: Since last time: Blocked by errors. For next time: Working on the user functionality for part 4. Blockers: No major blockers.
+
+Eric: Since last time: Blocked by midterm and other assignments. For next time: Working on the friends section for part 4. Blockers: No major blockers.
+
+Soul: Since last time: Blocked by assignments. For next time: Implementing picture functionality for part 4. Blockers: No major blockers.
+
+
 
