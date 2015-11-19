@@ -97,5 +97,17 @@ Eric: Since last time: Blocked by midterm and other assignments. For next time: 
 
 Soul: Since last time: Blocked by assignments. For next time: Implementing picture functionality for part 4. Blockers: No major blockers.
 
+### November 18th, 2015
+
+Alan: Stuck in China with Visa problems.
+
+Alex: Since last time: Updated a bunch of test and other code work. For next time: Have a good start for project part 5. Blockers: Nothing major.
+
+Eric: Since last time: Included user id persistence through view of app. Added some code to tests. Part of add friend working. For next time: Work on part 5, finish friend interface, work on search interface. Blockers: Major 350 project and 366 project.
+
+Daniel: Since last time: Worked on carrying the user over. Worked on user profile interface. For next time: Finish user profile interface work on project part 5. Blockers: Not too much.
+
+Soul: Since last time: I have basic framework for the photograph section. By next time: I will finish test cases by Friday, and all of the photo section by Wednesday. Blockers: none.
+
 
 
