@@ -60,7 +60,8 @@ Notes: We want to schedule a meeting to discuss details of each part of the mode
 
 Soul: Since last time I have responded to feedback, updated the use case wiki. For next time I will take look at project part3 and do some coding. Blockers: None.
 
-Stand up minutes October 28th, 2015:
+### October 28th, 2015:
+
 Eric:Since last time: Not a whole lot, been busy with miterms
 By next time: Start on the gui testing.
 Blockers: Midterm on Tuesday.
