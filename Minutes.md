@@ -110,5 +110,17 @@ Daniel: Since last time: Worked on carrying the user over. Worked on user profil
 
 Soul: Since last time: I have basic framework for the photograph section. By next time: I will finish test cases by Friday, and all of the photo section by Wednesday. Blockers: none.
 
+##November 25, 2015
+
+Eric:
+Since last time: Got friends fully working, can go to new trades from friends list, browsing inventory, browsing items, editing items.
+For next time: Be done
+Blockers: Equally large project looming in the near future
+
+Daniel:
+Since last time: Finished the user and edit user interfaces, gave up on making user an application
+For next time: Be done
+Blockers: Project next week
+
 
 
