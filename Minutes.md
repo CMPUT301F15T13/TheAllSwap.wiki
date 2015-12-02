@@ -122,5 +122,9 @@ Since last time: Finished the user and edit user interfaces, gave up on making u
 For next time: Be done
 Blockers: Project next week
 
+Soul:
+Since last time: Finished fixing the image test cases, working on the image displaying.
+For next time: Be done
+Blockers: 2 assignments from other courses.
 
 
