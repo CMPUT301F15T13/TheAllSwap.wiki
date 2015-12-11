@@ -516,3 +516,35 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 ||4. System removes item from inventory.
 |Test Description| Tests removal from inventory.
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java)
+
+|UC32| US13.01.01 |
+|---|---|
+|Use case name:| Clone Item from another user's inventory
+|Triggering event:| Owner wants to clone an item her/she also owns in friend's inventory
+|Brief description:| Allows user to add an item to their inventory with an identical profile to an existing item. This allows a user to add the same item without re-entering all the information.
+|Actors:|User, Friend, System
+|Preconditions:| User wants to copy an item in a friend's inventory into their own.
+|Postconditions:| Item exists in both inventories. (User and Friend)
+|Input:| Select existing item to clone.
+|Output:| User's inventory with cloned item in it.
+|Normal Execution Path|1. User opens view friend's inventory page. (Can be done either through Friends page or item search)
+||2. Users selects item to clone with long click. 
+||3. User presses clone item.
+||4. System adds item with identical fields to user's inventory.
+|Test Description| Tests item added successfully and Item remains in friend's inventory.
+Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java)
+
+|UC33| US12.01.01 |
+|---|---|
+|Use case name:| View app top traders
+|Triggering event:| User selects top traders menu in trade hub. 
+|Brief description:| A list of all other traders/borrowers are displayed in order of number of successful trades (current, in-progress, and complete)
+|Actors:|User, Server, System
+|Preconditions:| At least one active user to display. Otherwise display a message saying no active users. 
+|Postconditions:| List of traders displayed are in order of number of successful trades.
+|Input:| Navigation to top traders view. 
+|Output:| List of traders displayed in order. 
+|Normal Execution Path|1. User opens trade hub page.
+||2. Users selects top traders button. 
+|Test Description| Tests content of ListView is in order and not empty. 
+Test Source |[TradeTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java)
