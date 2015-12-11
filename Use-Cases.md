@@ -531,7 +531,7 @@ Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/m
 ||2. Users selects item to clone with long click. 
 ||3. User presses clone item.
 ||4. System adds item with identical fields to user's inventory.
-|Test Description| Tests item added successfully and Item remains in friend's inventory.
+|Test Description| Tests item added successfully and Item is actually copy of cloned item.
 Test Source |[InventoryTest](https://github.com/CMPUT301F15T13/TheAllSwap/blob/master/TheAllSwap/app/src/androidTest/java/com/example/qyu4/theallswap/InventoryTest.java)
 
 |UC33| US12.01.01 |
